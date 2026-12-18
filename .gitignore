@@ -1,0 +1,53 @@
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Build output
+build/
+dist/
+*.spec
+installer_output/
+
+# Application data
+storage/
+documents/
+vector_db/
+models/
+logs/
+cache/
+
+# Private files
+*.pdf
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.bak
+
+# Windows files
+Thumbs.db
+Desktop.ini
+# Unnecessary local files
+/mycalculator/
+temp/
+http-v2/
+installer_output/
+dist/
+build/
